@@ -1,0 +1,9 @@
+# Build output (contains Google's adb)
+*.exe
+
+# Local design working files
+.impeccable/
+logo/concepts.*
+logo/a-prompt.svg
+logo/b-pad.svg
+logo/c-signal.svg

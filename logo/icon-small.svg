@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>ADB Remote (small)</title>
+  <rect x="32" y="0" width="192" height="256" rx="40" fill="#005AB4"/>
+  <path fill="#FFFFFF" d="M80 48L56 72L104 120L56 168L80 192L152 120Z M128 176H192V208H128Z"/>
+</svg>
