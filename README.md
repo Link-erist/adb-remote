@@ -2,6 +2,10 @@
 
 A small Windows app that controls an Android phone over Wi-Fi with buttons instead of ADB commands.
 
+<p align="center">
+  <img src="docs/screenshot.png" width="720" alt="ADB Remote's connect screen and control screen">
+</p>
+
 ## Features
 
 - Finds phones with Wireless debugging on, then pairs and connects
@@ -38,3 +42,7 @@ If the phone isn't listed, enter its IP:port in the app.
 - Some phones need **USB debugging (Security settings)** turned on before taps, typing or the developer mode switch work.
 - Text input supports plain English characters only.
 - Screenshots are saved to `Pictures\ADB Remote`.
+
+## License
+
+[MIT](LICENSE). It covers this project's code, not Google's adb.
